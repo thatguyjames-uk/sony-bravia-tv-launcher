@@ -68,8 +68,11 @@ The goal is to make better use of existing hardware, not to pretend it is a new 
 | Weather | Configurable location and weather display with current conditions, wind speed and three-day forecast. Refresh intervals of 5, 15, 30 or 60 minutes when internet access is available. |
 | Network indicator | Shows available connection/interface information and live upload/download activity; provides a shortcut to network settings. Speed readings are observed traffic, not a full broadband speed test. |
 | Navigation | Designed around directional-pad movement and Select/Back on the Sony remote. |
-| App menu | The Sony APPS button opens Sony's native right-hand all-apps panel on the tested BRAVIA. | 
-| Profiles and settings | Options to personalise the launcher layout and presentation. |
+| Sony Apps menu | Opens Sony’s standard right-hand all-apps menu, retaining the familiar native app experience. The physical APPS button also opens this menu on the tested BRAVIA. |
+| Bluetooth | A direct home-screen shortcut opens Sony’s standard Bluetooth settings menu, avoiding the need to navigate through several layers of TV settings. Pairing and device management remain handled by Sony’s own interface. |
+| User profiles | Create and manage personalised profiles with a name, profile icon and PIN protection. |
+| Day and night mode | Switch between day and night presentation modes to suit the viewing environment. |
+| Settings | Personalise the launcher layout and presentation. |
 | Creator links | YouTube and Buy Me a Coffee shortcuts/QR support as part of the latest development build. |
 
 ## What it can and cannot do
@@ -80,6 +83,8 @@ The goal is to make better use of existing hardware, not to pretend it is a new 
 - Improve how frequently used apps are organised and accessed.
 - Display useful information such as weather, time, date and network activity.
 - Offer a more personal appearance while using the TV's existing Android environment.
+- Open the native Sony Apps and Bluetooth menus directly from the home screen, without unnecessary menu navigation.
+- Provide named profiles with icons and PINs, plus day and night display modes.
 
 **The launcher cannot:**
 
