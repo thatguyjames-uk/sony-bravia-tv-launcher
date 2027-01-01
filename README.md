@@ -1,2 +1,73 @@
-# sony-bravia-tv-launcher
-An independent custom launcher for older Sony BRAVIA Android TVs. Version 5.5 beta development showcase, features, compatibility and known limitations. No downloads.
+# Sony BRAVIA TV Launcher — 5.5 Beta
+
+A personal project to give older Sony Android TVs a cleaner, more configurable home screen without replacing the television itself. I started building this because my 2017 BRAVIA still has an excellent picture, but its original home screen and older software feel dated.
+
+> **Development preview — Version 5.5 Beta (Coffee build).** This project is still being tested. There are bugs and improvements outstanding. This repository is a showcase and development log, not a download page. No APK or source code is being released here at present.
+
+## My test television
+
+| Item | Specification |
+| --- | --- |
+| Model | Sony BRAVIA KD-65XE9005 (2017) |
+| Display | 65-inch 4K UHD (3840 × 2160) |
+| Operating system | Android TV 9 (Pie) |
+| Firmware | PKG6.7220.0365EUA |
+| Platform | BRAVIA_ATV2_EU (UK / Europe) |
+
+Other Sony models and Android TV versions have not been confirmed compatible. The goal is to make better use of existing hardware, not to pretend it is a new television.
+
+## Features and options
+
+| Feature | What it does |
+| --- | --- |
+| Home screen | A customised, remote-friendly app launcher designed for viewing from the sofa. |
+| App tiles | Access installed apps, organise their order, adjust tile style, rounded corners, app labels and icons. |
+| Appearance | Custom backgrounds, app icon packs and configurable grid layout. |
+| Clock and date | Customisable on-screen time and date display. |
+| Weather | Configurable location and weather display; refreshed periodically when an internet connection is available. |
+| Network indicator | Shows available connection/interface information and live upload/download activity; provides a shortcut to network settings. Speed readings are observed traffic, not a full broadband speed test. |
+| Navigation | Designed around directional-pad movement and Select/Back on the Sony remote. |
+| App menu | Working towards integration with Sony's original right-hand all-apps panel where the firmware allows it. |
+| Profiles and settings | Options to personalise the launcher layout and presentation. |
+| Creator links | YouTube and Buy Me a Coffee shortcuts/QR support as part of the latest development build. |
+
+## What it can and cannot do
+
+**The launcher can:**
+
+- Provide a different home screen for installed Android TV apps.
+- Improve how frequently used apps are organised and accessed.
+- Display useful information such as weather, time, date and network activity.
+- Offer a more personal appearance while using the TV's existing Android environment.
+
+**The launcher cannot:**
+
+- Upgrade Android TV 9, Sony firmware, drivers or the TV's hardware.
+- Make an unsupported streaming app compatible or bypass DRM, service restrictions, subscriptions or app requirements.
+- Guarantee control of all Sony-specific remote buttons, HDMI inputs, picture/audio settings or protected system menus. Some functions remain controlled by Sony's firmware.
+- Add RAM, improve the processor or remove the limits of older hardware. Complex graphics and animations need to be kept sensible.
+- Guarantee compatibility with every BRAVIA, Google TV or Android TV device.
+
+## Known issues and work in progress
+
+- **Sony APPS button:** The app drawer can open on the left instead of Sony's native right-hand all-apps panel. This integration still needs testing and refinement.
+- **HOME and remote navigation:** Behaviour can vary with the original launcher, firmware and remote; more testing is needed to ensure reliable focus, Back and HOME behaviour.
+- **Performance:** App loading, icon animations and transitions need continued optimisation for older processors and limited memory.
+- **Weather and network:** Refresh behaviour, disconnected states, interface detection and accuracy need further real-world testing.
+- **Compatibility:** Currently focused on my KD-65XE9005. Other models and firmware versions need independent testing before compatibility claims can be made.
+
+## Development plans
+
+- Refine the native Sony Apps panel and system shortcuts.
+- Improve focus handling and stability with the original remote.
+- Continue improving the appearance, responsiveness and customisation options.
+- Test Wi-Fi/Ethernet behaviour and weather updates.
+- Gather feedback from owners of older Sony Android TVs.
+
+## Feedback welcome
+
+Do you still use an older Sony BRAVIA Android TV? I'd love to hear which model and firmware you have, what you dislike about the original launcher, and what features you'd find useful. Please use this repository's Issues tab for suggestions and compatibility information. This is a development showcase, so please don't assume a public test build is available yet.
+
+**Created by James — [thatguyjames_uk on YouTube](https://www.youtube.com/@thatguyjames_uk).**
+
+This is an independent personal project and is not affiliated with, endorsed by or supported by Sony or Google.
