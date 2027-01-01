@@ -2,7 +2,7 @@
 
 A personal project to give older Sony Android TVs a cleaner, more configurable home screen without replacing the television itself. I started building this because my 2017 BRAVIA still has an excellent picture, but its original home screen and older software feel dated.
 
-Built with chatgpt and codex ( 10 hours plus ) with voice commands to check and sort out bugs and features
+Build with chatgpt and codex ( 10 hours plus )
 
 > **Development preview — Version 5.5 Beta (Coffee build).** This project is still being tested. There are bugs and improvements outstanding. This repository is a showcase and development log, not a download page. No APK or source code is being released here at present.
 
@@ -68,7 +68,7 @@ The goal is to make better use of existing hardware, not to pretend it is a new 
 | Weather | Configurable location and weather display with current conditions, wind speed and three-day forecast. Refresh intervals of 5, 15, 30 or 60 minutes when internet access is available. |
 | Network indicator | Shows available connection/interface information and live upload/download activity; provides a shortcut to network settings. Speed readings are observed traffic, not a full broadband speed test. |
 | Navigation | Designed around directional-pad movement and Select/Back on the Sony remote. |
-| App menu | Working towards integration with Sony's original right-hand all-apps panel where the firmware allows it. |
+| App menu | The Sony APPS button opens Sony's native right-hand all-apps panel on the tested BRAVIA. | 
 | Profiles and settings | Options to personalise the launcher layout and presentation. |
 | Creator links | YouTube and Buy Me a Coffee shortcuts/QR support as part of the latest development build. |
 
@@ -90,9 +90,11 @@ The goal is to make better use of existing hardware, not to pretend it is a new 
 - Run 4K live wallpapers reliably on my 2017 KD-65XE9005. The TV has limited RAM and processing resources, so 1080p (Full HD) or lighter live wallpapers are recommended. A 4K panel does not mean the TV can sustain a 4K animated launcher background.
 - Guarantee compatibility with every BRAVIA, Google TV or Android TV device.
 
-## Known issues and work in progress
+## Resolved in the current beta
 
-- **Sony APPS button:** The app drawer can open on the left instead of Sony's native right-hand all-apps panel. This integration still needs testing and refinement.
+- **Sony APPS button — fixed:** Pressing APPS now opens Sony's native right-hand all-apps panel instead of the left-hand app drawer on my test TV.
+
+## Known issues and work in progress
 - **HOME and remote navigation:** Behaviour can vary with the original launcher, firmware and remote; more testing is needed to ensure reliable focus, Back and HOME behaviour.
 - **Performance:** App loading, icon animations and transitions need continued optimisation for older processors and limited memory.
 - **Weather and network:** Refresh behaviour, disconnected states, interface detection and accuracy need further real-world testing.
@@ -102,7 +104,7 @@ The goal is to make better use of existing hardware, not to pretend it is a new 
 
 ## Development plans
 
-- Refine the native Sony Apps panel and system shortcuts.
+- Continue refining other system shortcuts.
 - Improve focus handling and stability with the original remote.
 - Continue improving the appearance, responsiveness and customisation options.
 - Test Wi-Fi/Ethernet behaviour and weather updates.
