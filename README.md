@@ -10,6 +10,10 @@ A personal project to give older Sony Android TVs a cleaner, more configurable h
 
 <img width="1920" height="1080" alt="Sony BRAVIA launcher home screen with custom app tiles, clock and weather" src="https://github.com/user-attachments/assets/1d520f3a-7d2c-496e-b84f-e096012ec283" />
 
+**Settings menu — background, layout, typography, icons, focus style, date/time, weather, USB backup and sync, TV settings and diagnostics.**
+
+<img width="1920" height="1080" alt="Sony BRAVIA launcher settings panel, including appearance options and creator QR links" src="https://github.com/user-attachments/assets/afabf0d0-2ad9-4750-b325-61af1ef8de60" />
+
 ## My test television
 
 | Item | Specification |
@@ -61,6 +65,8 @@ Other Sony models and Android TV versions have not been confirmed compatible. Th
 - **Performance:** App loading, icon animations and transitions need continued optimisation for older processors and limited memory.
 - **Weather and network:** Refresh behaviour, disconnected states, interface detection and accuracy need further real-world testing.
 - **Compatibility:** Currently focused on my KD-65XE9005. Other models and firmware versions need independent testing before compatibility claims can be made.
+
+- **Settings panel auto-close:** The left-hand settings menu can close unexpectedly after a short time. Investigating so it stays open until Back or Back to home is selected.
 
 ## Development plans
 
