@@ -32,7 +32,8 @@ A personal project to give older Sony Android TVs a cleaner, more configurable h
 | Firmware | PKG6.7220.0365EUA |
 | Platform | BRAVIA_ATV2_EU (UK / Europe) |
 
-Other Sony models and Android TV versions have not been confirmed compatible. The goal is to make better use of existing hardware, not to pretend it is a new television.
+Other Sony models and other Android TV versions have not been confirmed compatible. 
+The goal is to make better use of existing hardware, not to pretend it is a new television.
 
 ## Features and options
 
