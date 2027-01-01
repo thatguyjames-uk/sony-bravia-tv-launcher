@@ -4,6 +4,12 @@ A personal project to give older Sony Android TVs a cleaner, more configurable h
 
 > **Development preview — Version 5.5 Beta (Coffee build).** This project is still being tested. There are bugs and improvements outstanding. This repository is a showcase and development log, not a download page. No APK or source code is being released here at present.
 
+## Screenshots
+
+**Home screen — actual TV capture (location redacted for privacy)**
+
+<img width="1920" height="1080" alt="Sony BRAVIA launcher home screen with custom app tiles, clock and weather" src="https://github.com/user-attachments/assets/1d520f3a-7d2c-496e-b84f-e096012ec283" />
+
 ## My test television
 
 | Item | Specification |
