@@ -14,6 +14,14 @@ A personal project to give older Sony Android TVs a cleaner, more configurable h
 
 <img width="1920" height="1080" alt="Sony BRAVIA launcher settings panel, including appearance options and creator QR links" src="https://github.com/user-attachments/assets/afabf0d0-2ad9-4750-b325-61af1ef8de60" />
 
+**Network monitor — connection status for LAN, Wi-Fi and Internet, active TV interface, and live download/upload traffic. Press OK to open Network & Internet settings.**
+
+<img width="1920" height="1080" alt="Network status popup with Ethernet connection and live traffic" src="https://github.com/user-attachments/assets/b38e9b18-3829-46cb-ba12-3a03c93faeb3" />
+
+**Weather forecast — current conditions, temperatures, wind speed and three-day forecast (location redacted).**
+
+<img width="1920" height="1080" alt="Weather forecast panel with current conditions and three-day forecast, location hidden" src="https://github.com/user-attachments/assets/85955a40-844e-464f-b973-cb54b0e97995" />
+
 ## My test television
 
 | Item | Specification |
@@ -34,7 +42,7 @@ Other Sony models and Android TV versions have not been confirmed compatible. Th
 | App tiles | Access installed apps, organise their order, adjust tile style, rounded corners, app labels and icons. |
 | Appearance | Custom backgrounds, app icon packs and configurable grid layout. |
 | Clock and date | Customisable on-screen time and date display. |
-| Weather | Configurable location and weather display; refreshed periodically when an internet connection is available. |
+| Weather | Configurable location and weather display with current conditions, wind speed and three-day forecast. Refresh intervals of 5, 15, 30 or 60 minutes when internet access is available. |
 | Network indicator | Shows available connection/interface information and live upload/download activity; provides a shortcut to network settings. Speed readings are observed traffic, not a full broadband speed test. |
 | Navigation | Designed around directional-pad movement and Select/Back on the Sony remote. |
 | App menu | Working towards integration with Sony's original right-hand all-apps panel where the firmware allows it. |
