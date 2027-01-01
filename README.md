@@ -2,7 +2,7 @@
 
 A personal project to give older Sony Android TVs a cleaner, more configurable home screen without replacing the television itself. I started building this because my 2017 BRAVIA still has an excellent picture, but its original home screen and older software feel dated.
 
-Build with chatgpt and codex ( 10 hours plus )
+Built with chatgpt and codex ( 10 hours plus ) with voice commands to check and sort out bugs and features
 
 > **Development preview — Version 5.5 Beta (Coffee build).** This project is still being tested. There are bugs and improvements outstanding. This repository is a showcase and development log, not a download page. No APK or source code is being released here at present.
 
